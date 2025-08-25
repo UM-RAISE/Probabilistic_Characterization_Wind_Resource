@@ -1,0 +1,2 @@
+# Probabilistic_Characterization_Wind_Resource
+Probabilistic Characterization of Wind Diurnal Variability for Wind Resource Assessment
